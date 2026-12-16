@@ -1,0 +1,100 @@
+manifestVersion: 1.1
+id: blackcoin-more
+storage:
+  dataRoot: data
+category: crypto
+name: Blackcoin More
+version: "28.4.2"
+tagline: Run a Blackcoin node and stake your BLK
+icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
+description: >-
+  Run your own Blackcoin (BLK) node with Blackcoin More. It downloads and checks every block
+  of the Blackcoin network and helps keep it decentralised by relaying blocks and transactions
+  to other nodes.
+
+
+  Blackcoin is proof of stake: blocks are made by wallets that hold coins, not by miners. The
+  node's own wallet stakes the BLK you send to it, takes part in making blocks, and earns a
+  reward for each block it makes. An Umbrel is always on, which is what staking needs.
+
+
+  The dashboard's Staking tab says whether the wallet is staking and, if not, why: switched
+  off, still syncing, locked, or coins waiting for their 500 confirmations. It shows the
+  wallet's stake against the network's, the expected time to a reward, and the rewards earned.
+  By Blackcoin More's own default, 20% of each reward goes to the Blackcoin development fund;
+  the Settings tab changes the share, from 0 to 95%.
+
+
+  The Wallet tab creates the wallet, receives with a QR code, sends, shows an address's private
+  key or adds one from another wallet, and encrypts the wallet. An encrypted wallet has to be
+  unlocked for staking after every restart: the passphrase is never stored. Unlocking for
+  staking only lets the wallet stake while sending still needs the passphrase.
+
+
+  The first sync takes several hours: there are more than six million blocks, and every one is
+  verified. Leave the app running until it has caught up.
+
+
+  The node is built from the Blackcoin More source at the release tag, for x86 and ARM
+  (Raspberry Pi).
+releaseNotes: ""
+developer: Blackcoin More Developers
+website: https://blackcoin.org
+dependencies: []
+repo: https://github.com/CoinBlack/blackcoin-more
+support: https://github.com/CoinBlack/blackcoin-more/issues
+
+port: 7887
+gallery: []
+path: ""
+
+defaultUsername: ""
+defaultPassword: ""
+
+widgets:
+  - id: "stats"
+    type: "four-stats"
+    refresh: "5s"
+    endpoint: "web:3000/api/widget/stats"
+    link: ""
+    example:
+      type: "four-stats"
+      link: ""
+      items:
+        - title: "Connections"
+          text: "12"
+          subtext: "peers"
+        - title: "Mempool"
+          text: "1.2"
+          subtext: "kB"
+        - title: "Staking"
+          text: "Yes"
+          subtext: "staking"
+        - title: "Block"
+          text: "6132000"
+          subtext: "main"
+  - id: "sync"
+    type: "text-with-progress"
+    refresh: "2s"
+    endpoint: "web:3000/api/widget/sync"
+    link: ""
+    example:
+      type: "text-with-progress"
+      link: ""
+      title: "Blockchain sync"
+      text: "83%"
+      progressLabel: "Block 5,100,000 of 6,132,000"
+      progress: 0.83
+# The chain can be downloaded again; the wallet cannot. The wallet folder stays in backups.
+backupIgnore:
+  - data/blackcoin/blocks/*
+  - data/blackcoin/chainstate/*
+  - data/blackcoin/indexes/*
+  - data/blackcoin/debug.log
+  - data/blackcoin/*/blocks/*
+  - data/blackcoin/*/chainstate/*
+  - data/blackcoin/*/indexes/*
+  - data/blackcoin/*/debug.log
+
+submitter: Craig Donnachie
+submission: https://github.com/cdonnachie/blackcoin-umbrel-app-store
