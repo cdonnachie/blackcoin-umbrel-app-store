@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.1-patch.1"
+version: "28.4.1-patch.2"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -38,9 +38,10 @@ description: >-
   The node is built from the Blackcoin More source at the release tag, for x86 and ARM
   (Raspberry Pi).
 releaseNotes: >-
-  The node now refuses peers running Blackcoin 30.x, a daemon that follows a separate chain and
-  that the Blackcoin project has asked operators not to run. Their address ranges are banned
-  for a year and each one is logged. The node itself is unchanged.
+  The node now turns on blockunknownservices, so it drops peers that advertise the reserved
+  service bits 24-31, along with their gossiped addresses. Nodes of the separate Blackcoin 30.x
+  chain set one of those bits, and no Blackcoin More release does. Adding
+  blockunknownservices=0 to user.conf turns it off.
 developer: Blackcoin More Developers
 website: https://blackcoin.org
 dependencies: []

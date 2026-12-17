@@ -8,7 +8,7 @@ services:
       APP_PORT: 3000
 
   node:
-    image: ghcr.io/cdonnachie/blackcoin-more:28.4.1@sha256:89a1bd0bcc3efa7a9537daf396e49a607875b98f00771a2fb8464931a8ad797a
+    image: ghcr.io/cdonnachie/blackcoin-more:28.4.1-1@sha256:88853775ae72e5a48adadd1bdcd252b93f16bd67e661a76d708ee4e951408b45
     user: "1000:1000"
     restart: on-failure
     # Time for blackmored to write its databases out on shutdown
