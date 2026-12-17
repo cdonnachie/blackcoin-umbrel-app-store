@@ -8,7 +8,7 @@ services:
       APP_PORT: 3000
 
   node:
-    image: ghcr.io/cdonnachie/blackcoin-more:28.4.2@sha256:PENDING
+    image: ghcr.io/cdonnachie/blackcoin-more:28.4.1@sha256:PENDING
     user: "1000:1000"
     restart: on-failure
     # Time for blackmored to write its databases out on shutdown

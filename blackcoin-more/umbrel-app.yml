@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.2"
+version: "28.4.1"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -71,7 +71,7 @@ widgets:
           text: "Yes"
           subtext: "staking"
         - title: "Block"
-          text: "6132000"
+          text: "6120000"
           subtext: "main"
   - id: "sync"
     type: "text-with-progress"
@@ -83,7 +83,7 @@ widgets:
       link: ""
       title: "Blockchain sync"
       text: "83%"
-      progressLabel: "Block 5,100,000 of 6,132,000"
+      progressLabel: "Block 5,100,000 of 6,120,000"
       progress: 0.83
 # The chain can be downloaded again; the wallet cannot. The wallet folder stays in backups.
 backupIgnore:
