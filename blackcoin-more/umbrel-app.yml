@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.1-patch.3"
+version: "28.4.1-patch.4"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -38,10 +38,9 @@ description: >-
   The node is built from the Blackcoin More source at the release tag, for x86 and ARM
   (Raspberry Pi).
 releaseNotes: >-
-  A node that has seen the separate Blackcoin 30.x chain warns that it does not agree with its
-  peers, because that chain has more work than the real one. The dashboard now explains this
-  when the node is on the right chain, instead of passing on the node's advice to upgrade. Each
-  warning is also shown once, not twice.
+  While new coins or stake rewards mature, the Staking tab now counts down from their own
+  confirmations, saying when the first of them can stake and when all of them can. Before, it
+  always showed the full 500-block wait, however long the coins had already been confirming.
 developer: Blackcoin More Developers
 website: https://blackcoin.org
 dependencies: []
