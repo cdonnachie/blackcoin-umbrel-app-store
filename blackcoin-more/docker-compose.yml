@@ -20,6 +20,8 @@ services:
       - ${APP_DATA_DIR}/data/blackcoin:/data/blackcoin
       # Written by the dashboard's Settings page, read at each start
       - ${APP_DATA_DIR}/data/settings:/data/settings:ro
+      # Wallet backups on their way to the dashboard, and uploaded backups to restore
+      - ${APP_DATA_DIR}/data/transfer:/data/transfer
     environment:
       BLK_NETWORK: "${APP_BLACKCOIN_NETWORK}"
       P2P_PORT: "${APP_BLACKCOIN_P2P_PORT}"
@@ -29,15 +31,16 @@ services:
       RPC_ALLOW: "${NETWORK_IP}/16"
 
   web:
-    image: ghcr.io/cdonnachie/blackcoin-more-ui:1.0.4@sha256:2e27be957e3b88338bea29c007ea12d0a611c6e314ca79afc04041c16720d201
-    # Starts as root only to give data/settings to 1000:1000 (an update creates it owned by
-    # root), then drops to 1000:1000 before serving anything
+    image: ghcr.io/cdonnachie/blackcoin-more-ui:1.0.5@sha256:5282332a2e5fb6be68ae8acb8dea6084a64ef85a7d1c4c9fb7fed505df136b4e
+    # Starts as root only to give data/settings and data/transfer to 1000:1000 (an update
+    # creates them owned by root), then drops to 1000:1000 before serving anything
     user: "0:0"
     restart: on-failure
     depends_on:
       - node
     volumes:
       - ${APP_DATA_DIR}/data/settings:/data/settings
+      - ${APP_DATA_DIR}/data/transfer:/data/transfer
     environment:
       RPC_HOST: "${APP_BLACKCOIN_NODE_HOST}"
       RPC_PORT: "${APP_BLACKCOIN_RPC_PORT}"
@@ -45,6 +48,7 @@ services:
       RPC_PASS: "${APP_BLACKCOIN_RPC_PASS}"
       P2P_PORT: "${APP_BLACKCOIN_P2P_PORT}"
       SETTINGS_DIR: /data/settings
+      TRANSFER_DIR: /data/transfer
       # Only requests through the proxy with the Umbrel login may change settings or the
       # wallet. umbrelOS 1.x runs it on the host, so it connects from the network gateway;
       # older versions ran it as this container.

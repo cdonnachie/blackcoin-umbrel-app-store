@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.1-patch.5"
+version: "28.4.1-patch.6"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -38,9 +38,13 @@ description: >-
   The node is built from the Blackcoin More source at the release tag, for x86 and ARM
   (Raspberry Pi).
 releaseNotes: >-
-  The Staking tab now shows the chance of a reward in the next 24 hours and 7 days, and how long
-  the wallet has been staking without a break. Time spent staking does not shorten the expected
-  wait, since every block is a fresh draw, so these show what to expect instead.
+  The Wallet tab can now download a backup of the whole wallet, and restore one on a node that
+  has no wallet yet, from this page or from Blackcoin More on a computer. An encrypted wallet's
+  backup stays encrypted with its passphrase.
+
+
+  If you encrypted the wallet, take a new backup: encrypting gives the wallet new keys for the
+  addresses it hands out from then on, and copies made before it do not have them.
 developer: Blackcoin More Developers
 website: https://blackcoin.org
 dependencies: []
@@ -98,6 +102,8 @@ backupIgnore:
   - data/blackcoin/*/chainstate/*
   - data/blackcoin/*/indexes/*
   - data/blackcoin/*/debug.log
+  # Wallet files only pass through here
+  - data/transfer/*
 
 submitter: Craig Donnachie
 submission: https://github.com/cdonnachie/blackcoin-umbrel-app-store
