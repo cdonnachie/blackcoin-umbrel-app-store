@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.1-patch.7"
+version: "28.4.2"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -38,15 +38,15 @@ description: >-
   The node is built from the Blackcoin More source at the release tag, for x86 and ARM
   (Raspberry Pi).
 releaseNotes: >-
-  The Staking tab's "Staking for" is now "Since last reward" (or "Since coins matured" before the
-  first): the wait so far, from the chain, so restarting the node no longer resets it. If the
-  wallet was not staking for part of that time, such as while locked after a restart, it also
-  says how much of the wait was spent staking. The tab also shows again when the node is still
-  catching up with the chain.
+  Blackcoin More 28.4.2. It fixes nodes disagreeing about proof-of-stake blocks, header sync
+  stalls, and old-style addresses starting BLk or BLK being refused. A wallet unlocked for
+  staking only can no longer send without the passphrase. A checkpoint past the 2026 fork
+  disconnects peers on the separate Blackcoin 30.x chain, and nodes that had seen that chain
+  stop warning that they "do not fully agree with our peers".
 
 
-  Last update added wallet backup and restore on the Wallet tab. If you encrypted the wallet,
-  take a new backup: encrypting gives it new keys for the addresses it hands out from then on.
+  The dashboard no longer bans Blackcoin 30.x peers, since the node now drops them itself, and
+  lifts the bans it set before.
 developer: Blackcoin More Developers
 website: https://blackcoin.org
 dependencies: []

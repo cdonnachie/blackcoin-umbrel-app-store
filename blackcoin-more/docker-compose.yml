@@ -8,7 +8,7 @@ services:
       APP_PORT: 3000
 
   node:
-    image: ghcr.io/cdonnachie/blackcoin-more:28.4.1-1@sha256:88853775ae72e5a48adadd1bdcd252b93f16bd67e661a76d708ee4e951408b45
+    image: ghcr.io/cdonnachie/blackcoin-more:28.4.2@sha256:7ef6451ff308a0bc0d3978d2cf69754961605ce4f9d80080edd0f0deceb2759f
     user: "1000:1000"
     restart: on-failure
     # Time for blackmored to write its databases out on shutdown
@@ -31,7 +31,7 @@ services:
       RPC_ALLOW: "${NETWORK_IP}/16"
 
   web:
-    image: ghcr.io/cdonnachie/blackcoin-more-ui:1.0.6@sha256:16b54866667c36896dca3aeaf146451083f61ea5676edee8a158218bc5a87fc4
+    image: ghcr.io/cdonnachie/blackcoin-more-ui:1.0.7@sha256:99387db0697d319d4529e0adb6338f9a44f51d26f5478b66df46d674aeda9316
     # Starts as root only to give data/settings and data/transfer to 1000:1000 (an update
     # creates them owned by root), then drops to 1000:1000 before serving anything
     user: "0:0"
