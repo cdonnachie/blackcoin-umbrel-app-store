@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.2"
+version: "28.4.2-patch.1"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -38,7 +38,10 @@ description: >-
   The node is built from the Blackcoin More source at the release tag, for x86 and ARM
   (Raspberry Pi).
 releaseNotes: >-
-  Blackcoin More 28.4.2. It fixes nodes disagreeing about proof-of-stake blocks, header sync
+  The Peers tab shows each peer's country, looked up on the device like the globe's locations.
+
+
+  Last update: Blackcoin More 28.4.2. It fixes nodes disagreeing about proof-of-stake blocks, header sync
   stalls, and old-style addresses starting BLk or BLK being refused. A wallet unlocked for
   staking only can no longer send without the passphrase. A checkpoint past the 2026 fork
   disconnects peers on the separate Blackcoin 30.x chain, and nodes that had seen that chain

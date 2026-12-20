@@ -31,7 +31,7 @@ services:
       RPC_ALLOW: "${NETWORK_IP}/16"
 
   web:
-    image: ghcr.io/cdonnachie/blackcoin-more-ui:1.0.7@sha256:99387db0697d319d4529e0adb6338f9a44f51d26f5478b66df46d674aeda9316
+    image: ghcr.io/cdonnachie/blackcoin-more-ui:1.0.8@sha256:7b3ebdcf9cd6a1dc486fc59e63ec7b7488c48aa83b1a0790d36f7df92d408eb9
     # Starts as root only to give data/settings and data/transfer to 1000:1000 (an update
     # creates them owned by root), then drops to 1000:1000 before serving anything
     user: "0:0"
