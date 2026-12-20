@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.1-patch.6"
+version: "28.4.1-patch.7"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -38,13 +38,15 @@ description: >-
   The node is built from the Blackcoin More source at the release tag, for x86 and ARM
   (Raspberry Pi).
 releaseNotes: >-
-  The Wallet tab can now download a backup of the whole wallet, and restore one on a node that
-  has no wallet yet, from this page or from Blackcoin More on a computer. An encrypted wallet's
-  backup stays encrypted with its passphrase.
+  The Staking tab's "Staking for" is now "Since last reward" (or "Since coins matured" before the
+  first): the wait so far, from the chain, so restarting the node no longer resets it. If the
+  wallet was not staking for part of that time, such as while locked after a restart, it also
+  says how much of the wait was spent staking. The tab also shows again when the node is still
+  catching up with the chain.
 
 
-  If you encrypted the wallet, take a new backup: encrypting gives the wallet new keys for the
-  addresses it hands out from then on, and copies made before it do not have them.
+  Last update added wallet backup and restore on the Wallet tab. If you encrypted the wallet,
+  take a new backup: encrypting gives it new keys for the addresses it hands out from then on.
 developer: Blackcoin More Developers
 website: https://blackcoin.org
 dependencies: []
