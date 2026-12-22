@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.2-patch.1"
+version: "28.4.2-patch.2"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -38,7 +38,8 @@ description: >-
   The node is built from the Blackcoin More source at the release tag, for x86 and ARM
   (Raspberry Pi).
 releaseNotes: >-
-  The Peers tab shows each peer's country, looked up on the device like the globe's locations.
+  Blocks, transactions and wallet addresses now link to the blk.explorerhub.net explorer. The
+  heights and hashes in Latest blocks open the block there.
 
 
   Last update: Blackcoin More 28.4.2. It fixes nodes disagreeing about proof-of-stake blocks, header sync
