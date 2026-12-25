@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.2-patch.2"
+version: "28.4.2-patch.3"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -38,6 +38,12 @@ description: >-
   The node is built from the Blackcoin More source at the release tag, for x86 and ARM
   (Raspberry Pi).
 releaseNotes: >-
+  The Staking tab and the This node card now show the expected yearly return at the network's
+  current stake, before and after the development fund's share, and how much that is a year for
+  your wallet. Every block pays a fixed 1.5 BLK shared among everyone staking, so the return falls
+  as more coins stake.
+
+
   Blocks, transactions and wallet addresses now link to the blk.explorerhub.net explorer. The
   heights and hashes in Latest blocks open the block there.
 
