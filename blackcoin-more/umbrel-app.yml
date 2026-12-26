@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.2-patch.3"
+version: "28.4.2-patch.4"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -38,6 +38,11 @@ description: >-
   The node is built from the Blackcoin More source at the release tag, for x86 and ARM
   (Raspberry Pi).
 releaseNotes: >-
+  A banner at the top of the dashboard now says when the wallet is locked and not staking, on
+  every tab, with a box to unlock it for staking right there. The wallet locks itself whenever
+  the node restarts, so after this update unlock it once more from the banner.
+
+
   The Staking tab and the This node card now show the expected yearly return at the network's
   current stake, before and after the development fund's share, and how much that is a year for
   your wallet. Every block pays a fixed 1.5 BLK shared among everyone staking, so the return falls
