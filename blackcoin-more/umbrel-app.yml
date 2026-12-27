@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: crypto
 name: Blackcoin More
-version: "28.4.2-patch.5"
+version: "28.4.2-patch.6"
 tagline: Run a Blackcoin node and stake your BLK
 icon: https://raw.githubusercontent.com/CoinBlack/blackcoin-more/master/share/pixmaps/bitcoin256.png
 description: >-
@@ -39,8 +39,9 @@ description: >-
   (Raspberry Pi).
 releaseNotes: >-
   The rewards table on the Staking tab now lists blocks your wallet staked that lost to another
-  block at the same height. They are marked Beaten, with the reward they would have paid struck
-  through, and are left out of the reward totals as before.
+  block at the same height. They are marked Beaten, with their height and the reward they would
+  have paid struck through, and are left out of the reward totals as before. Since last reward
+  counts from your last real reward, not from a beaten block.
 
 
   A banner at the top of the dashboard now says when the wallet is locked and not staking, on
